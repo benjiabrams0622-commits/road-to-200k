@@ -1,0 +1,16 @@
+{
+  "name": "Sports Advertising: Road to $200K",
+  "short_name": "Road to 200K",
+  "description": "A sports advertising sales career simulator.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08402a",
+  "theme_color": "#08402a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
